@@ -5,12 +5,12 @@
 <link>https://icemonk79.github.io/it-rss/</link>
 <description>Dnevni pregled IT, sajber bezbednosti, hardvera i kripto vesti</description>
 <language>sr</language>
-<lastBuildDate>Mon, 07 Dec 2026 05:55:25 +0100</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 05:56:05 +0100</lastBuildDate>
 <item>
 <title>Jutarnji IT izveštaj – ponedeljak, 7. 12. 2026.</title>
 <link>https://icemonk79.github.io/it-rss/</link>
-<guid isPermaLink="false">it-izvestaj-2026-12-07-0555</guid>
-<pubDate>Mon, 07 Dec 2026 05:55:25 +0100</pubDate>
+<guid isPermaLink="false">it-izvestaj-2026-12-07-0556</guid>
+<pubDate>Mon, 07 Dec 2026 05:56:05 +0100</pubDate>
 <description><![CDATA[<h2><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYBAMAAAASWSDLAAAAMFBMVEXh5+yISTYAAACbZFKoqa7o6+7epoy2xc7Q2d+qrbDNkXbZ4uiVp7KXqLOCPinVn4ZE5cPmAAAAEHRSTlP8/gD+9hP7/1oL/qJol/9cVq7Z+wAAAO5JREFUeNqdx7FLAmEYgPHH97u7WqK+QcJNjhKDCqVQUIgzj1oc+hMCqaagIXBpCFcRQso5aCsEocmWAokKIoKDLKyxlnYp8a6WwL1n+j3K1uPO6lc38qJ1TmmVvr/86B1vbU5ehOydg4Xk+08dKDM9U8Fat2C0aVLbx7GSmRMXTOLk9alOLelFTImrB2mx6/GWQBJZQFrAuRI8gACYR4gSdBBAkMcJ6AR5IOQL7ShQBZltSnfg2fCJPXflswYYrusAJv/JGdLgZjh7qr98++eRQzVVDF8DUBo7MryNs7s0UH1asQx/u9AoAc+x1+9fH/k9EKcbWd4AAAAASUVORK5CYII=" alt="" width="20" height="20"/> Jutarnji IT izveštaj – ponedeljak, 7. decembar 2026</h2>
 <h2><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYBAMAAAASWSDLAAAAMFBMVEX/piT/qjL/qlX/fx//rzP/AAD/rTL/VVX//38AAAD/rDL/tDX/uzz//wD/qy7/rDJoAzWAAAAAEHRSTlMcXAMD0wGQAwIA+vsHARCrGXo8TwAAAQhJREFUeNotjjtLA0EABmf31oMIki1M4wNUxCJwIb2ggtFCFEUQMfjAwsqANv4CsbNIFVkQIlhIQEiZIhIORBFEiBAsBW1tLlhcToxnselm+IpvhAFA/b7uaV8BwPnj1NE+EgDnZLudB7t407WZ7LGV+04t0ICzAqpbmk1llkECl6NlPhqAguhgpyq2PM2dgpu3EWJdBBTOZj0g9TDG+4sw2fVyAIBeleqpxyL8cT7rax0rh8+iOBxbdr+6KjE+wV+ySmLDbwoDhEOIhWsXSS43n9QMRiUQBgp9V6KRdm3bZBs3swgIQ0ha7N62bKgcEGenLQAJF4Wo4tGTfLBUadpjo+L+7zkfgH9rLko/k3G0kwAAAABJRU5ErkJggg==" alt="HITNO" width="20" height="20"/> Najvažnije danas</h2>
 <ul>
@@ -74,7 +74,7 @@
 <li><b>VPN</b> – Virtual Private Network: šifrovani tunel kroz internet do udaljene mreže.</li>
 </ul>
 <p>U ciklusu 1 smo montirali Flat High Performance i sredili kabl i napajanje, u ciklusu 2 smo ga stavili iza firewall-a. Sada idemo korak dublje: alarmi koje antena prijavljuje u Starlink aplikaciji i preko Telemetry API-ja. Starlink alarm se uključuje ako je uslov ispunjen bar jednom u prethodnih 15 sekundi i traje dok je problem aktivan.</p>
-<p>1. <b>ethernet_slow_10mbps / ethernet_slow_100mbps</b> – port se dogovorio na 10 ili 100 Mbps umesto 1000 Mbps. Gotovo uvek kabl, konektor ili port na firewall-u; proveri da je port na tvom Kerio/FortiGate uređaju na 1000 Mbps auto-negotiation.</p>
+<p>1. <b>ethernet_slow_10mbps / ethernet_slow_100mbps</b> – port se dogovorio na 10 ili 100 Mbps umesto 1000 Mbps. Starlink kaže da je verovatan uzrok kabl ili konekcija; proveri da je port na tvom Kerio/FortiGate uređaju na 1000 Mbps auto-negotiation.</p>
 <p>2. <b>power_supply_thermal_throttling</b> – napajanje se pregreva, pa antena sama smanjuje potrošnju. Na jahti: napajanje ne sme da stoji u zatvorenom ormaru bez ventilacije.</p>
 <p>3. <b>thermal_throttling</b> – antena je pregrejana i smanjuje performanse dok se ne ohladi. Uređaji su projektovani za normalan rad ispod 50 °C okolne temperature.</p>
 <p>4. <b>thermal_shutdown</b> – antena je prešla maksimalnu temperaturu i prekinula servis; u ekstremnim slučajevima se restartuje. Proveri da nije blizu izduvnog otvora, dimnjaka ili drugog izvora toplote.</p>
@@ -150,7 +150,7 @@
 <li><b>VPN</b> – Virtual Private Network: šifrovani tunel kroz internet do udaljene mreže.</li>
 </ul>
 <p>U ciklusu 1 smo montirali Flat High Performance i sredili kabl i napajanje, u ciklusu 2 smo ga stavili iza firewall-a. Sada idemo korak dublje: alarmi koje antena prijavljuje u Starlink aplikaciji i preko Telemetry API-ja. Starlink alarm se uključuje ako je uslov ispunjen bar jednom u prethodnih 15 sekundi i traje dok je problem aktivan.</p>
-<p>1. <b>ethernet_slow_10mbps / ethernet_slow_100mbps</b> – port se dogovorio na 10 ili 100 Mbps umesto 1000 Mbps. Gotovo uvek kabl, konektor ili port na firewall-u; proveri da je port na tvom Kerio/FortiGate uređaju na 1000 Mbps auto-negotiation.</p>
+<p>1. <b>ethernet_slow_10mbps / ethernet_slow_100mbps</b> – port se dogovorio na 10 ili 100 Mbps umesto 1000 Mbps. Starlink kaže da je verovatan uzrok kabl ili konekcija; proveri da je port na tvom Kerio/FortiGate uređaju na 1000 Mbps auto-negotiation.</p>
 <p>2. <b>power_supply_thermal_throttling</b> – napajanje se pregreva, pa antena sama smanjuje potrošnju. Na jahti: napajanje ne sme da stoji u zatvorenom ormaru bez ventilacije.</p>
 <p>3. <b>thermal_throttling</b> – antena je pregrejana i smanjuje performanse dok se ne ohladi. Uređaji su projektovani za normalan rad ispod 50 °C okolne temperature.</p>
 <p>4. <b>thermal_shutdown</b> – antena je prešla maksimalnu temperaturu i prekinula servis; u ekstremnim slučajevima se restartuje. Proveri da nije blizu izduvnog otvora, dimnjaka ili drugog izvora toplote.</p>
